@@ -1,0 +1,40 @@
+<DOCTYPE html>
+    <html lang="es">
+        <head>
+            <meta charset="utf-8">
+            <meta name ="viewport" conbtent="windth=device-width, initial-scale=1">
+            <title>Practica 04 - formulario</title>
+        </head>
+        <body>
+            <!--Aqui ira tu formulario-->
+         
+
+    <h1>Formulario de Contacto</h1>
+    <!--Formulario con validacion nativa-->
+    <form action="#" method="post" novalidate>
+        <fieldset>
+          <!--Nombre completo-->
+    <label for="nombre">Nombre completo</label>
+    <input id ="nombre" name="nombre"type= "text" placeholder="Ej: Ana maria lopez" required>
+    <!--Correo electronico-->
+    <label for="email">Correo electronico</label>
+    <input id="email" name="email" type="email" placeholder="Ej:" required>
+    <!--telefono-->
+    <label for="telefono">Telefono</label>
+    <input id="telefono" name="telefono" type="tel" placeholder="Ej: 1234567890" pattern="[0-9]{10}" required>  
+        </fieldset>
+
+        <!--Mensaje-->
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" name="mensaje" placeholder="Un formulario de contacto es una herramienta online que permite a los usuarios enviar mensajes o consultas a través de un sitio web" minlength="10" required></textarea>
+            <!--Comentarios (textarea), aceptacion de terminos y botones-->
+    </form>
+    
+    <!--Botones-->
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpiar</button>
+    <!--Validaciones-->
+    <!--El telefono debe tener exactamente 9 digitos-->
+
+</body>
+</html>
